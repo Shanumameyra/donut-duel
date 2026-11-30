@@ -1,1 +1,1 @@
-{"agent_id":"87752d5b-23e2-4a46-a1b8-89fb81d7cbad","note":"PENDING — builder usage row appears only after this run ends; finisher: query muse.db for this session id and replace this file with the real row before bundling/submit."}
+{"agent_id":"87752d5b-23e2-4a46-a1b8-89fb81d7cbad","created_at":1796049413,"input_tokens":2965271,"message_id":"7ce24742-41ff-409a-85e3-987c12b913e7","model":"ipnext/avocado-5.17-v2","output_tokens":20952}
