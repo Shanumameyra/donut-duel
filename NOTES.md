@@ -65,5 +65,5 @@
 
 ## Repo commit
 
-- Final HEAD: (see finisher report / git ls-remote)
+- Final HEAD: 021cb8c9a4b0a6b81c813d00082a999e8d730b66 (verified via git ls-remote)
 - URL: https://github.com/Shanumameyra/donut-duel
